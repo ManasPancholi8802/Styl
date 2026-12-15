@@ -1,14 +1,32 @@
 # styl
 
-**Linter, validator, and formatter for MapLibre GL / Mapbox GL style JSON.**  
+A fast, opinionated linter, validator, and formatter for Mapbox GL and MapLibre GL style JSON files
+
+[![CI](https://github.com/navidnabavi/styl/actions/workflows/rust.yml/badge.svg)](https://github.com/navidnabavi/styl/actions/workflows/rust.yml) [![Rust](https://img.shields.io/badge/rust-2021_edition-orange.svg)](https://www.rust-lang.org) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![MapLibre Spec v8](https://img.shields.io/badge/MapLibre_spec-v8-green.svg)](https://maplibre.org/maplibre-style-spec/)
+
+## Table of contents
+
+- [Why styl?](#why-styl)
+- [Features](#features)
+- [Installation](#installation)
+- [Homebrew (macOS / Linux)](#homebrew-macos--linux)
+- [One-line installer](#one-line-installer)
+- [Cargo (requires Rust)](#cargo-requires-rust)
+- [Build from source](#build-from-source)
+- [Usage](#usage)
+- [Exit Codes](#exit-codes)
+- [Editor Integration](#editor-integration)
+- [CI Integration](#ci-integration)
+- [Configuration](#configuration)
+- [Documentation](#documentation)
+- [Supported Specs](#supported-specs)
+
+---
+
+**Linter, validator, and formatter for MapLibre GL / Mapbox GL style JSON.**
 Catch spec violations, enforce best practices, and keep style files consistent — in CI or locally.
 
 ![styl overview](assets/overview.svg)
-
-[![CI](https://github.com/navidnabavi/styl/actions/workflows/rust.yml/badge.svg)](https://github.com/navidnabavi/styl/actions/workflows/rust.yml)
-[![Rust](https://img.shields.io/badge/rust-2021_edition-orange.svg)](https://www.rust-lang.org)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![MapLibre Spec v8](https://img.shields.io/badge/MapLibre_spec-v8-green.svg)](https://maplibre.org/maplibre-style-spec/)
 
 ---
 
@@ -137,7 +155,6 @@ See [Language Server](docs/lsp.md) for Helix setup, settings, and which files it
     version: v0.0.4      # pin styl version (optional)
 ```
 
-
 **Pre-commit hook:**
 ```bash
 styl fmt --check style.json && styl check style.json
@@ -199,4 +216,4 @@ All four must pass before opening a PR.
 
 ## License
 
-MIT
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.

@@ -43,3 +43,7 @@ All four must pass cleanly.
 - MapLibre v8 (primary): https://maplibre.org/maplibre-style-spec/
 - v8 JSON schema: https://github.com/maplibre/maplibre-style-spec/blob/main/src/reference/v8.json
 - Mapbox (secondary): https://docs.mapbox.com/mapbox-gl-js/style-spec/
+
+## Maintainer
+
+This repository is maintained by [@ManasPancholi8802](https://github.com/ManasPancholi8802).
